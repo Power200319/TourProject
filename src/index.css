@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Cambodia-inspired design system */
+    --background: 35 15% 98%;
+    --foreground: 25 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 25% 15%;
+
+    /* Rich temple gold primary */
+    --primary: 38 85% 45%;
+    --primary-foreground: 35 15% 98%;
+    --primary-glow: 42 90% 60%;
+
+    /* Deep red secondary inspired by Khmer architecture */
+    --secondary: 0 65% 35%;
+    --secondary-foreground: 35 15% 98%;
+
+    /* Lush green accent */
+    --accent: 145 60% 35%;
+    --accent-foreground: 35 15% 98%;
+
+    --muted: 35 8% 95%;
+    --muted-foreground: 25 15% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 12% 88%;
+    --input: 35 12% 92%;
+    --ring: 38 85% 45%;
+
+    /* Custom gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(38 85% 45%), hsl(42 90% 60%), hsl(0 65% 35%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(35 8% 98%));
+    --gradient-sunset: linear-gradient(180deg, hsl(42 90% 60%), hsl(25 80% 50%));
+
+    /* Shadows with warm tone */
+    --shadow-warm: 0 10px 30px -10px hsl(38 85% 45% / 0.3);
+    --shadow-card: 0 4px 20px -4px hsl(25 25% 15% / 0.1);
+    --shadow-glow: 0 0 40px hsl(42 90% 60% / 0.4);
+
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 25% 8%;
+    --foreground: 35 15% 92%;
+
+    --card: 25 20% 12%;
+    --card-foreground: 35 15% 92%;
+
+    --popover: 25 20% 12%;
+    --popover-foreground: 35 15% 92%;
+
+    --primary: 42 90% 60%;
+    --primary-foreground: 25 25% 8%;
+    --primary-glow: 38 85% 45%;
+
+    --secondary: 0 50% 25%;
+    --secondary-foreground: 35 15% 92%;
+
+    --accent: 145 45% 25%;
+    --accent-foreground: 35 15% 92%;
+
+    --muted: 25 15% 15%;
+    --muted-foreground: 35 8% 65%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 15% 18%;
+    --input: 25 15% 18%;
+    --ring: 42 90% 60%;
+
+    /* Dark mode gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(42 90% 60%), hsl(38 85% 45%), hsl(0 50% 25%));
+    --gradient-card: linear-gradient(145deg, hsl(25 20% 12%), hsl(25 15% 15%));
+    --shadow-warm: 0 10px 30px -10px hsl(42 90% 60% / 0.2);
+    --shadow-glow: 0 0 40px hsl(42 90% 60% / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
