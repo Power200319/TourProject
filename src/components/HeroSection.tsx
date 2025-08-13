@@ -45,66 +45,6 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* Content */}
-      <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
-        <div className="flex items-center justify-center mb-4">
-          <MapPin className="w-6 h-6 text-primary-glow mr-2" />
-          <span className="text-primary-glow font-medium">
-            {slides[currentSlide].location}
-          </span>
-        </div>
-        
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-          {slides[currentSlide].title}
-        </h1>
-        
-        <p className="text-xl md:text-2xl mb-8 text-white/90">
-          {slides[currentSlide].subtitle}
-        </p>
-
-        {/* Search Card */}
-        <Card variant="elevated" className="max-w-4xl mx-auto p-6 bg-white/10 backdrop-blur-md border-white/20">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-            <div className="relative">
-              <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-white/70 w-5 h-5" />
-              <Input
-                placeholder="Where do you want to go?"
-                className="pl-10 bg-white/20 border-white/30 text-white placeholder:text-white/70"
-              />
-            </div>
-            
-            <div className="relative">
-              <Calendar className="absolute left-3 top-1/2 transform -translate-y-1/2 text-white/70 w-5 h-5" />
-              <Input
-                type="date"
-                className="pl-10 bg-white/20 border-white/30 text-white"
-              />
-            </div>
-            
-            <div className="relative">
-              <Users className="absolute left-3 top-1/2 transform -translate-y-1/2 text-white/70 w-5 h-5" />
-              <Input
-                placeholder="2 Adults"
-                className="pl-10 bg-white/20 border-white/30 text-white placeholder:text-white/70"
-              />
-            </div>
-            
-            <Button variant="hero" size="lg" className="w-full">
-              Search Tours
-            </Button>
-          </div>
-        </Card>
-
-        {/* Action Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-          <Button variant="hero" size="xl">
-            Explore Destinations
-          </Button>
-          <Button variant="outline" size="xl" className="bg-white/10 border-white/30 text-white hover:bg-white/20">
-            Watch Video
-          </Button>
-        </div>
-      </div>
 
       {/* Slide Indicators */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-3">
